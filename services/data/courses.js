@@ -1,0 +1,75 @@
+let mockCourses = [
+  {
+    id: "1",
+    title: "Complete Web Development Bootcamp",
+    description:
+      "Learn HTML, CSS, JavaScript, React, Node.js and more in this comprehensive course.",
+    instructor: "Sarah Johnson",
+    category: "Web Development",
+    price: 99.99,
+    duration: "40 hours",
+    difficulty: "Beginner",
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800",
+    status: "Published",
+    createdAt: "2024-01-15",
+  },
+  {
+    id: "2",
+    title: "Advanced React Patterns",
+    description:
+      "Master advanced React concepts including hooks, context, and performance optimization.",
+    instructor: "Michael Chen",
+    category: "Web Development",
+    price: 149.99,
+    duration: "25 hours",
+    difficulty: "Advanced",
+    image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800",
+    status: "Published",
+    createdAt: "2024-02-01",
+  },
+  {
+    id: "3",
+    title: "Data Science Fundamentals",
+    description:
+      "Introduction to data analysis, visualization, and machine learning with Python.",
+    instructor: "Dr. Emily Williams",
+    category: "Data Science",
+    price: 199.99,
+    duration: "50 hours",
+    difficulty: "Intermediate",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800",
+    status: "Published",
+    createdAt: "2024-01-20",
+  },
+  {
+    id: "4",
+    title: "UI/UX Design Masterclass",
+    description:
+      "Learn the principles of user interface and user experience design from scratch.",
+    instructor: "Alex Martinez",
+    category: "Design",
+    price: 129.99,
+    duration: "30 hours",
+    difficulty: "Beginner",
+    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800",
+    status: "Draft",
+    createdAt: "2024-03-05",
+  },
+  {
+    id: "5",
+    title: "Mobile App Development with React Native",
+    description:
+      "Build cross-platform mobile applications using React Native and Expo.",
+    instructor: "David Kim",
+    category: "Mobile Development",
+    price: 179.99,
+    duration: "35 hours",
+    difficulty: "Intermediate",
+    image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800",
+    status: "Published",
+    createdAt: "2024-02-15",
+  },
+];
+module.exports = {
+  mockCourses,
+};
